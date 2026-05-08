@@ -38,13 +38,13 @@ pm2 save
 pm2 startup   # siga as instruções exibidas
 ```
 
-O servidor fica disponível em: `http://IP_DA_VPS:3001`
+O servidor fica disponível em: `http://IP_DA_VPS:3002`
 
 ---
 
 ## 3. Configurar Nginx como proxy reverso (opcional, mas recomendado)
 
-Isso permite usar `https://api.seudominio.com` no lugar de `http://IP:3001`.
+Isso permite usar `https://api.seudominio.com` no lugar de `http://IP:3002`.
 
 ```nginx
 # /etc/nginx/sites-available/rankd-api
@@ -53,7 +53,7 @@ server {
     server_name api.seudominio.com;
 
     location / {
-        proxy_pass http://localhost:3001;
+        proxy_pass http://localhost:3002;
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection 'upgrade';
