@@ -32,7 +32,7 @@ export const SortableItem: React.FC<SortableItemProps> = ({ id, label, index }) 
       className={clsx(
         "relative flex items-center gap-4 px-5 py-4 rounded-xl border",
         "select-none cursor-grab",
-        "transition-all duration-150",
+        !isDragging && "transition-colors duration-150",
         isDragging
           ? "border-[#E8FF00]/60 bg-[#1a1a0a] shadow-2xl shadow-[#E8FF00]/10 scale-[1.02] z-50 opacity-100 cursor-grabbing"
           : "border-[#1e1e1e] bg-[#111111] hover:border-[#2a2a2a] hover:bg-[#161616]"
