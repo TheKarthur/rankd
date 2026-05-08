@@ -28,7 +28,7 @@ export const SortableItem: React.FC<SortableItemProps> = ({ id, label, index }) 
   return (
     <div
       ref={setNodeRef}
-      style={style}
+      style={{ ...style, touchAction: "none" }}
       className={clsx(
         "relative flex items-center gap-4 px-5 py-4 rounded-xl border",
         "select-none cursor-grab",

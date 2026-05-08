@@ -47,9 +47,10 @@ export const Home: React.FC = () => {
             </h1>
           </div>
           <Link to="/criar">
-            <Button size="md" className="hidden sm:flex">
+            <Button size="md" className="flex">
               <Plus size={15} />
-              Criar ranking
+              <span className="hidden sm:inline">Criar ranking</span>
+              <span className="sm:hidden">Criar</span>
             </Button>
           </Link>
         </div>
