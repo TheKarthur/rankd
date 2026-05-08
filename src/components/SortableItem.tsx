@@ -22,7 +22,7 @@ export const SortableItem: React.FC<SortableItemProps> = ({ id, label, index }) 
 
   const style = {
     transform: CSS.Transform.toString(transform),
-    transition,
+    transition: isDragging ? undefined : transition,
   };
 
   return (
