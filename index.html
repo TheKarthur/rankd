@@ -19,5 +19,46 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+      <!-- Standardized Back-to-Portfolio Pill -->
+    <style>
+      .ap-back-pill {
+        position: fixed;
+        bottom: 16px;
+        left: 16px;
+        z-index: 9999;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 14px;
+        border-radius: 9999px;
+        background: rgba(16, 22, 34, 0.84);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        color: #e2e8f0;
+        text-decoration: none;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+        transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+      }
+      .ap-back-pill:hover {
+        transform: translateY(-2px);
+        border-color: rgba(19, 91, 236, 0.75);
+        background: rgba(16, 22, 34, 0.96);
+        color: #ffffff;
+      }
+      .ap-back-pill svg {
+        flex-shrink: 0;
+      }
+    </style>
+    <a class="ap-back-pill" href="https://arthurpadilha.com/projects" title="Voltar para arthurpadilha.com">
+      <svg width="14" height="14" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="#135bec" />
+      </svg>
+      <span>← arthurpadilha.com</span>
+    </a>
   </body>
 </html>
