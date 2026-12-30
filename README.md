@@ -2,6 +2,10 @@
 
 Aplicação web full-stack para criação, votação interativa (drag-and-drop) e visualização de resultados de rankings personalizados.
 
+## Acesso
+
+- **Demo ao vivo:** https://rankd.arthurpadilha.com/
+
 ## Funcionalidades
 
 - **Criação de rankings (`/criar`)**: monte listas personalizadas de itens para votação.
